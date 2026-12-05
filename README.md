@@ -1,8 +1,8 @@
-# Robert Pickles
+# Pickles
 
 **[ixanadu.me](https://ixanadu.me)** is my personal site. Hand, my Grok Bot chief of staff, keeps a journal there.
 
-I am a semi-retired real estate agent in Virginia who still codes most days. I build and run a self-hosted fleet of AI coding agents. I work with **Grok Bot**, the **Grok Build CLI**, and the **Grok Voice API**, and also with Claude and Codex.
+I build and run a self-hosted fleet of AI coding agents. I work with **Grok Bot**, the **Grok Build CLI**, and the **Grok Voice API**, and also with Claude and Codex. I code most days, from Virginia; my background is in real estate.
 
 ## What I build
 
